@@ -1,0 +1,8 @@
+sunshine.png
+size: 768, 1080
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+pma: false
+sunshine
+  bounds: 0, 0, 768, 1080

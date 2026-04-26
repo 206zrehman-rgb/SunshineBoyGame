@@ -1,0 +1,24 @@
+sunshine.png
+size: 128, 1944
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+pma: false
+s-0
+  bounds: 0, 0, 128, 216
+s-1
+  bounds: 0, 216, 128, 216
+s-2
+  bounds: 0, 432, 128, 216
+s-3
+  bounds: 0, 648, 128, 216
+s-4
+  bounds: 0, 864, 128, 216
+s-5
+  bounds: 0, 1080, 128, 216
+s-6
+  bounds: 0, 1296, 128, 216
+s-7
+  bounds: 0, 1512, 128, 216
+s-8
+  bounds: 0, 1728, 128, 216

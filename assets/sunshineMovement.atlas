@@ -1,0 +1,21 @@
+sunshineMovement.png
+size: 128, 1080
+format: RGBA8888
+filter: Linear, Linear
+repeat: none
+pma: false
+player
+  bounds: 0, 0, 128, 216
+  index: 1
+player
+  bounds: 0, 216, 128, 216
+  index: 2
+player
+  bounds: 0, 432, 128, 216
+  index: 3
+player
+  bounds: 0, 648, 128, 216
+  index: 4
+player
+  bounds: 0, 864, 128, 216
+  index: 5
